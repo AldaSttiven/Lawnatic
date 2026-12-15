@@ -3,6 +3,8 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'ascii_icon.dart';
+
 void main() => runApp(const LauncherApp());
 
 const _channel = MethodChannel('stvn.launcher/apps');
@@ -145,9 +147,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                                 SizedBox(
                                   width: 52,
                                   height: 52,
-                                  child: app.icon != null
-                                      ? Image.memory(app.icon!, gaplessPlayback: true)
-                                      : const Icon(Icons.android, size: 48),
+                                  child: AsciiIcon(cacheKey: app.package, png: app.icon),
                                 ),
                                 const SizedBox(height: 6),
                                 Text(
