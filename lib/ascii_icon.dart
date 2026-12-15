@@ -4,7 +4,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 
 /// Rampa de caracteres de menos a más "denso".
-const _ramp = ' .:-=+*#%@';
+const _ramp = ' .-*';
 
 /// Columnas y filas del dibujo. Un carácter monoespaciado mide ~0.6 de ancho
 /// por 1 de alto, así que 14x8 queda casi cuadrado.
